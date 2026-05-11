@@ -73,7 +73,7 @@ Ao adicionar uma nova carta, o corpo da requisição deve seguir os esquemas aba
 ### 🥊 Monstros (`/api/monstros`)
 | Campo | Tipo | Descrição | Exemplo |
 | :--- | :--- | :--- | :--- |
-| **nome** | String | Nome oficial da carta (Obrigatório) | "Mago Negro" |
+| **nome** | String | Nome da carta | "Mago Negro" |
 | **ataque** | Number | Pontos de ATK | 2500 |
 | **defesa** | Number | Pontos de DEF | 2100 |
 | **tipo** | String | Raça/Classe do monstro | "Mago" |
@@ -84,15 +84,15 @@ Ao adicionar uma nova carta, o corpo da requisição deve seguir os esquemas aba
 ### 🪄 Magias (`/api/magias`)
 | Campo | Tipo | Descrição | Exemplo |
 | :--- | :--- | :--- | :--- |
-| **nome** | String | Nome oficial da carta (Obrigatório) | "Raigeki" |
-| **tipo** | String | Categoria (Normal, Contínua, Equipe...) | "Normal" |
+| **nome** | String | Nome da carta | "Raigeki" |
+| **tipo** | String | Categoria (Normal, Contínua, Equipa...) | "Normal" |
 | **elemento** | String | Sempre definido como "Magia" | "Magia" |
 | **efeito** | String | Descrição da habilidade | "Destrua todos os monstros..." |
 
 ### 🛡️ Armadilhas (`/api/armadilhas`)
 | Campo | Tipo | Descrição | Exemplo |
 | :--- | :--- | :--- | :--- |
-| **nome** | String | Nome oficial da carta (Obrigatório) | "Força do Espelho" |
+| **nome** | String | Nome da carta | "Força do Espelho" |
 | **tipo** | String | Categoria (Normal, Resposta, Contínua) | "Resposta" |
 | **elemento** | String | Sempre definido como "Armadilha" | "Armadilha" |
 | **efeito** | String | Descrição da habilidade | "Quando um monstro declarar ataque..." |
@@ -104,7 +104,7 @@ Ao adicionar uma nova carta, o corpo da requisição deve seguir os esquemas aba
 Para uma experiência interativa, acesse:
 👉 **[http://localhost:3000/docs](http://localhost:3000/docs)**
 
-Lá você pode testar cada método HTTP diretamente pelo navegador sem precisar de ferramentas externas como Postman.
+Lá você pode testar cada método HTTP diretamente pelo navegador.
 
 ---
 
