@@ -1,0 +1,125 @@
+{
+    "cartasDeMonstro": [
+        {
+            "id": 1,
+            "nome": "Mago Negro",
+            "ataque": 2500,
+            "defesa": 2100,
+            "tipo": "Mago",
+            "elemento": "Trevas",
+            "nivel": 7,
+            "efeito": ""
+        },
+        {
+            "id": 2,
+            "nome": "Dragão Branco de Olhos Azuis",
+            "ataque": 3000,
+            "defesa": 2500,
+            "tipo": "Dragão",
+            "elemento": "Luz",
+            "nivel": 8,
+            "efeito": ""
+        },
+        {
+            "id": 3,
+            "nome": "Dragão Negro de Olhos Vermelhos",
+            "ataque": 2400,
+            "defesa": 2000,
+            "tipo": "Dragão",
+            "elemento": "Trevas",
+            "nivel": 7,
+            "efeito": ""
+        },
+        {
+            "id": 4,
+            "nome": "Lady Harpia",
+            "ataque": 1300,
+            "defesa": 1400,
+            "tipo": "Besta Alada",
+            "elemento": "Vento",
+            "nivel": 4,
+            "efeito": ""
+        },
+        {
+            "id": 5,
+            "nome": "Kuriboh",
+            "ataque": 300,
+            "defesa": 200,
+            "tipo": "Demônio/Efeito",
+            "elemento": "Trevas",
+            "nivel": 1,
+            "efeito": "Durante o cálculo de dano do turno do oponente, descarte Kuriboh para reduzir o dano de uma batalha a zero."
+        },
+        {
+            "id": 6,
+            "nome": "Pequena Maga Negra",
+            "ataque": 2000,
+            "defesa": 1700,
+            "tipo": "Mago/Efeito",
+            "elemento": "Trevas",
+            "nivel": 6,
+            "efeito": "Ganha 300 de ATK para cada 'Mago Negro' ou 'Mago do Caos das Trevas' no Cemitério."
+        },
+        {
+            "nome": "decode talker",
+            "ataque": 2500,
+            "defesa": 0,
+            "tipo": "cyberse",
+            "efeito": "Ganhe 500 de ATK para cada monstro para o qual ele apontar. Quando seu oponente ativar um card ou efeito que escolha como alvo um ou mais cards que você controla (Efeito Rápido): você pode oferecer como Tributo 1 monstro para o qual este card apontar; negue a ativação e, se isso acontecer, destrua esse card.",
+            "id": 8
+        }
+    ],
+    "cartas de magia": [
+        {
+            "id": 1,
+            "nome": "Reviver Monstro",
+            "tipo": "Normal",
+            "elemento": "Magia",
+            "efeito": "Escolha 1 monstro no Cemitério de qualquer duelista; Invoque-o por Invocação-Especial."
+        },
+        {
+            "id": 2,
+            "nome": "Pote da Ganância",
+            "tipo": "Normal",
+            "elemento": "Magia",
+            "efeito": "Compre 2 cartas."
+        },
+        {
+            "id": 3,
+            "nome": "Raigeki",
+            "tipo": "Normal",
+            "elemento": "Magia",
+            "efeito": "Destrua todos os monstros que seu oponente controla."
+        },
+        {
+            "id": 4,
+            "nome": "Polimerização",
+            "tipo": "Normal",
+            "elemento": "Magia",
+            "efeito": "Invoque por Invocação-Fusão 1 Monstro de Fusão do seu Deck Adicional, usando monstros da sua mão ou do seu lado do campo como Matérias de Fusão."
+        },
+        {
+            "id": 5,
+            "nome": "Mundo Toon",
+            "tipo": "Contínua",
+            "elemento": "Magia",
+            "efeito": "Ative este card ao pagar 1000 LP."
+        },
+        {
+            "id": 6,
+            "nome": "Espada Legendária",
+            "tipo": "Equipamento",
+            "elemento": "Magia",
+            "efeito": "Equipe apenas a um monstro do tipo Guerreiro. O monstro equipado ganha 300 de ATK e DEF."
+        }
+    ],
+    "cartasDeArmadilha": [
+        {
+            "nome": "Negativação de ataque",
+            "tipo": "resposta",
+            "elemento": "armadilha",
+            "efeito": "Quando um monstro do oponente declarar um ataque: escolha o monstro atacante; negue o ataque e, depois, encerre a Fase de Batalha.",
+            "id": 1
+        }
+    ]
+}
